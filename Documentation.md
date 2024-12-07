@@ -54,6 +54,9 @@ En voici une liste :
 11. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
 12. [Supprimer son compte](#Supprimer-son-compte)
 
+## La connexion
+Les utilisateurs pourront utiliser des sites tiers [Facebook, Google, etc] pour s'inscrire/se connecter.
+
 ## La gestion des clubs
 ### Création d'un club
 N'importe quel utilisateur pourra créer un club. Seulement, afin qu'un club puisse être actif, il faudra payer une somme par mois ou par an.
