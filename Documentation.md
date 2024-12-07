@@ -17,8 +17,13 @@ Pour chaque recherche, l'utilisateur devra renseigner les informations suivantes
 
 
 # Financement de l'application
-## Dons
+La réflexion sur le financement de l’application est primordiale afin de payer au moins les frais d'hébergement. l'idée n'est pas, dans un premier temps, de dégager des bénéfices.
+Les axes de réflexion afin de financer l'application sont listés ci dessous
+## 1. Dons
 ## Modèle Freenium
+### La création d'un club
+
+### La recherche de joueur 
 ## Pubs
 ## Application Payante
 
