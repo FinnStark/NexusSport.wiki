@@ -43,9 +43,9 @@ En voici une liste :
 5. [Premium](#Premium)
 6. [Faire un don](#Faire-un-don)
 7. [Signaler un bug](#Signaler-un-bug)
-8. [Signaler un utilisateur](#Signaler -un-utilisateur)
+8. [Signaler un utilisateur](#Signaler-un-utilisateur)
 9. [Proposer une fonctionnalité](#Proposer-une-fonctionnalité)
-10. [Les CGU](#CGU)
+10. [Les CGU (Conditions Générales d'Utilisation)](#Les-Conditions-Générales-d'Utilisation)
 11. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
 12. [Supprimer son compte](#Supprimer-son-compte)
 
@@ -85,19 +85,42 @@ La date de naissance ne sera pas obligatoire.
 ## Les sports
 Il faudra lister le plus de sports possible. ça ne sera pas évident.
 Si un club ou des utilisateurs ne trouvent pas le sport qu'ils souhaitent, alors ils auront, dans la liste des sport, une choix "Proposer un sport". Ils devront alors ajouter le titre du sport, une description, et proposer des niveaux par défaut si possible.
+Les joueurs qui [adhèrent à un club](#Les-clubs-de-l'utilisateur) auront le sport de ce club automatiquement ajouté.
+Si l'utilisateur ajoute un sport sans passer par un club, il devra définir son niveau selon les niveaux standard.
 
 ## Les clubs de l'utilisateur
-
+Un utilisateur pourra créer un [club](#La-gestion-des-clubs). 
+Un Utilisateur pourra adhérer à un club et le quitter.
+La recherche des clubs se fera par nom, ou sur une carte éventuellement.
+L'utilisateur devra saisir ses niveaux en fonction des niveaux proposés par club si elles existent, le cas échéant, en fonction des niveaux proposés par l'application.
+L'utilisateur pourra, s'il le désire, enregistrer des paramètres par défaut pour une recherche de joueur dans ce club. Ainsi il aura juste a modifier la date et potentiellement la durée.
 
 ## Les réglages
+Le menu réglages concerne tout ce qui touche aux paramètres de l'application. C'est a dire, les notifications etc.
+
 ## Premium
+Le modèle Freemium est la solution la plus envisagée pour financer l'application. Voir [Modèle-Freemium](#Modèle-Freemium)
+
 ## Faire un don
+L'utilisateur aura la possibilité de faire un don. Voir [Dons](#Dons)
+
 ## Signaler un bug
+Il sera possible pour l'utilisateur de remonter un bug rencontré.
+
 ## Signaler un utilisateur
+Il sera possible de signaler un utilisateur. Ce signalement peut être par rapport à son pseudo, le choix de ses mots etc...
+
 ## Proposer une fonctionnalité
-## Les CGU
+L'utilisateur pourra proposer une fonctionnalités aux devs.
+
+## Les Conditions Générales d'Utilisation
+Les seront et doivent toujours être disponibles pour l'utilisateur.
+
 ## Consulter mes données enregistrées
+L'utilisateur doit avoir accès aux données qui ont été collectées.
+
 ## Supprimer son compte
+L'utilisateur doit pouvoir supprimer son compte. Cette action est irréversible et entraine une suppression de toutes ses données (messages, adhésions aux clubs, messageries privées avec d'autres joueurs, etc...)
 
 # Financement de l'application
 La réflexion sur le financement de l’application est primordiale afin de payer au moins les frais d'hébergement. l'idée n'est pas, dans un premier temps, de dégager des bénéfices.
@@ -128,16 +151,18 @@ Cependant il est envisager de permettre à l'utilisateur de regarder un certain 
 ## 5.Application Payante
 Rendre un application totalement payante limiterai le nombre d'utilisateurs. Il existe des alternatives (certes moins pratiques) mais qui sont gratuites. 
 
+
 # Axes de réflexion 
 ## Les bots
 Il faut éviter le plus possible les bots. Pour se faire il faut se renseigner pour savoir comment éviter les bots.
 
+
 # Évolutions possibles futures
 ## Activités par lieu géographique
 Il pourrait être intéressant pour ceux qui pratiquent le sport hors club d'avoir une possibilité de trouver d'autres pratiquants. Par exemple pour de la course a pied, ou un match de beach volley, etc...
+
 ## A2F
 L'authentification à deux facteurs peut être proposée afin que les utilisateurs puisse garder leurs compte en sécurité, qu'il n'y ait pas usurpation d'identité entre autre.
-
 
 
 # Les informations utilisateurs
