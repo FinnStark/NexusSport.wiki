@@ -27,7 +27,8 @@ En voici une liste :
 9. [Supprimer son compte](#Supprimer-son-compte)
 
 ## Les messages privés
-
+Afin que les joueurs puissent échanger s'ils le souhaitent sur des détails en privé. Il faudra un système de messagerie. La messagerie devra être chiffrée afin de respecter la vie privée des utilisateurs. 
+**Dans un premier temps, la messagerie ne permettra pas d'envoyer des images, des gifs ou d'autres types de média.**
 
 # Fonctionnalités secondaires
 ## Les informations personnelles
