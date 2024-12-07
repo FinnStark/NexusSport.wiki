@@ -12,6 +12,10 @@ Pour chaque recherche, l'utilisateur devra renseigner les informations suivantes
 4. Le nombre de joueurs recherchés.
 5. Le niveau
 
+Les recherches de joueurs seront historisées si elles sont terminées. 
+Par terminée, il est entendu qu'elles rentrent dans l'un des cas suivants : 
+- L'horaire de la session + la durée de la session à dépassée l'heure actuelle.
+- A définir...
 
 ## Les paramètres utilisateurs
 Il y aura toute une liste de menus qui seront détaillés dans les fonctionnalités secondaires.
@@ -25,6 +29,12 @@ En voici une liste :
 7. [Les CGU](#CGU)
 8. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
 9. [Supprimer son compte](#Supprimer-son-compte)
+
+## La gestion des clubs
+### Message en avant
+Les gestionnaires de club pourront envoyer un message à destination de leurs adhérents sur le fil de recherche des joueurs.
+Les gestionnaires de club pourront décider de créer un club public, privé ou semi privé. Un paramètre pourra être modifié et sera prit en compte instantanément.
+Les gestionnaires de club doivent avoir un moyen de purger leurs joueurs afin que si d'une année sur l'autre les joueurs ne ré adhèrent pas, ils puisse les purger sans se fatiguer. (Éventuellement proposer d'ajouter une fin d'adhésion).
 
 ## Les messages privés
 Afin que les joueurs puissent échanger s'ils le souhaitent sur des détails en privé. Il faudra un système de messagerie. La messagerie devra être chiffrée afin de respecter la vie privée des utilisateurs. 
