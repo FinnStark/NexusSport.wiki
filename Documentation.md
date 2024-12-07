@@ -13,18 +13,54 @@ Pour chaque recherche, l'utilisateur devra renseigner les informations suivantes
 5. Le niveau
 
 
+## Les paramètres utilisateurs
+Il y aura toute une liste de menus qui seront détaillés dans les fonctionnalités secondaires.
+En voici une liste : 
+1. [Les informations personnelles](#Les-informations-personnelles)
+2. [Les sports](#Les-sports)
+3. [Les clubs du joueurs](#Les-clubs)
+4. [Les réglages](#Les-réglages)
+5. [Faire un don](#Faire-un-don)
+6. [Premium](#Premium)
+7. [Les CGU](#CGU)
+8. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
+9. [Supprimer son compte](#Supprimer-son-compte)
+
+## Les messages privés
+
+
 # Fonctionnalités secondaires
+## Les informations personnelles
 
 
 # Financement de l'application
 La réflexion sur le financement de l’application est primordiale afin de payer au moins les frais d'hébergement. l'idée n'est pas, dans un premier temps, de dégager des bénéfices.
 Les axes de réflexion afin de financer l'application sont listés ci dessous
+
 ## 1. Dons
-## Modèle Freenium
-### La création d'un club
+Une page de don sera créé dans les paramètres utilisateurs.
+
+## 2. La création d'un club
+La création d'un club pourrait couter un certain prix (à définir). On parle pour l'instant d'un prix de 5€ au mois. A voir si ça serai viable.
+
+## 3. Modèle Freemium
+Un modèle freemium est la solution la plus intéressante pour l'application. Y proposer des fonctionnalités "non-bloquantes" en gratuit et proposer des fonctionnalités payantes qui permettraient plus de libertés aux utilisateurs.
+
+### La messagerie privée
+Les utilisateurs pourraient avoir accès a un messagerie privée si ils sont en premium. Insérer une messagerie privée dans une base de donnée ajoute beaucoup de données et donc un certain prix pour l'espace en base. 
+
+### Ajouter plusieurs joueurs à une partie.
+On peut imaginer que dans l'utilisation gratuite de l'application, l'utilisateur ne pourrait ajouter que sa personne dans une recherche de joueurs. mais en version payante il pourrait ajouter plusieurs personnes dans la partie.
 
 ### La recherche de joueur 
-## Pubs
-## Application Payante
+Les utilisateurs ne pourraient poster qu'un certain nombre de recherche de joueur par club simultanément tant que celles ci sont ouvertes.
+
+## 4. Pubs
+La pub est un moyen que nous n’envisageons pas. C'est une pollution sonore et/ou visuelle qui n'a pas sa place dans une application fonctionnelle.
+Cependant il est envisager de permettre à l'utilisateur de regarder un certain nombre de pubs afin d'avoir un accès freemium pour une durée déterminée.
+
+## 5.Application Payante
+Rendre un application totalement payante limiterai le nombre d'utilisateurs. Il existe des alternatives (certes moins pratiques) mais qui sont gratuites. 
+
 
 # Évolutions possibles futures
