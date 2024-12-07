@@ -22,10 +22,9 @@ L'utilisateur aura pour obligation de renseigner un horaire et une durée d'acti
 L'utilisateur aura pour obligation de renseigner le nombre de joueurs recherchés pour l'activité.
 
 ### Le niveau
-Les clubs.
-
-
-
+L'application proposera des niveaux par défaut pour les sports (pour aider les clubs)
+Les clubs pourront définir des niveaux par défaut qui viendront écraser ceux par défaut dans l'application.
+Les joueurs devront choisir plusieurs niveau parmi tous les niveaux proposés par le club.
 
 ### Historisation des recherches de joueurs
 Les recherches de joueurs seront historisées si elles sont terminées. 
@@ -42,15 +41,22 @@ En voici une liste :
 4. [Les réglages](#Les-réglages)
 5. [Faire un don](#Faire-un-don)
 6. [Premium](#Premium)
-7. [Les CGU](#CGU)
-8. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
-9. [Supprimer son compte](#Supprimer-son-compte)
+7. [Signaler un bug](#Signaler -un-bug)
+8. [Rapporter un utilisateur](#Rapporter-un-utilisateur)
+9. [Les CGU](#CGU)
+10. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
+11. [Supprimer son compte](#Supprimer-son-compte)
 
 ## La gestion des clubs
+### Politique du club
+Les gestionnaires de club pourront décider de créer un club public, semi privé ou privé. Un paramètre pourra être modifié et sera prit en compte instantanément.
+
 ### Message en avant
 Les gestionnaires de club pourront envoyer un message à destination de leurs adhérents sur le fil de recherche des joueurs.
-Les gestionnaires de club pourront décider de créer un club public, privé ou semi privé. Un paramètre pourra être modifié et sera prit en compte instantanément.
-Les gestionnaires de club doivent avoir un moyen de purger leurs joueurs afin que si d'une année sur l'autre les joueurs ne ré adhèrent pas, ils puisse les purger sans se fatiguer. (Éventuellement proposer d'ajouter une fin d'adhésion).
+
+### Purge des joueurs
+Les gestionnaires de club doivent avoir un moyen de purger leurs joueurs afin que si d'une année sur l'autre les joueurs ne ré-adhèrent pas, ils puisse les purger sans faire du cas par cas. (Éventuellement proposer d'ajouter une date de fin d'adhésion qui serait un paramètre par défaut).
+ça peut être un QR-code proposé au club afin que lors de la ré adhésion, le joueur scan juste le code et sont adhésion dans l'application est prolongée.
 
 ## Les messages privés
 Afin que les joueurs puissent échanger s'ils le souhaitent sur des détails en privé. Il faudra un système de messagerie. La messagerie devra être chiffrée afin de respecter la vie privée des utilisateurs. 
@@ -58,7 +64,21 @@ Afin que les joueurs puissent échanger s'ils le souhaitent sur des détails en 
 
 # Fonctionnalités secondaires
 ## Les informations personnelles
+Dans les informations personnelles, l'utilisateur aura accès aux information qui le concerne et pourra modifier certaines d'entre elles.
+Les informations personnelles sensibles ne seront pas accessibles par les autres utilisateurs. 
+Les gestionnaires des clubs pourront par contre avoir accès a certaines informations concernant leurs adhérant.
 
+### Les pseudo
+Le pseudo est unique et obligatoire. Il sera non modifiable pour un certain temps. Peut être à long terme il sera modifiable après un laps de temps a définir.
+
+### L'adresse mail
+Une adresse mail ne pourra être associée qu'a un seul compte. Mais elle pourra être modifiée par l'utilisateur.
+
+### Le nom et le prénom
+Ce sera des informations obligatoires. Certains sites de réservations de créneaux de sport demandent un nom complet. L'utilisateur qui recherche des joueurs devra alors pouvoir avoir accès aux noms des joueurs pour réserver un créneau/terrain.
+
+### La date de naissance
+La date de naissance ne sera pas obligatoire. 
 
 # Financement de l'application
 La réflexion sur le financement de l’application est primordiale afin de payer au moins les frais d'hébergement. l'idée n'est pas, dans un premier temps, de dégager des bénéfices.
@@ -89,6 +109,9 @@ Cependant il est envisager de permettre à l'utilisateur de regarder un certain 
 ## 5.Application Payante
 Rendre un application totalement payante limiterai le nombre d'utilisateurs. Il existe des alternatives (certes moins pratiques) mais qui sont gratuites. 
 
+# Axes de réflexion 
+## Les bots
+Il faut éviter le plus possible les bots. Pour se faire il faut se renseigner pour savoir comment éviter les bots.
 
 # Évolutions possibles futures
 ## A2F
