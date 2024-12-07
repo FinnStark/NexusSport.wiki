@@ -1,21 +1,37 @@
 # Introduction
-L'application sert à réunir des joueurs efficacement pour faire du sport au sein d'un club de sport.
+L'application sert à réunir des joueurs efficacement pour faire du sport au sein d'un club et/ou d'un sport.
 Il ne s'agit pas d'une application pour rencontrer des gens. 
 
 # Fonctionnalités principales
 ## La recherche de joueurs 
 L'utilisateur devra pouvoir poster des recherche de joueurs sur une page principale.
 Pour chaque recherche, l'utilisateur devra renseigner les informations suivantes : 
-1. Une description simple
+1. Une description
 2. Un horaire de début
 3. Une durée
 4. Le nombre de joueurs recherchés.
 5. Le niveau
 
+### Une description
+L'utilisateur pourra saisir une description. Ce ne sera pas une obligation.
+
+### Horaire de début & durée
+L'utilisateur aura pour obligation de renseigner un horaire et une durée d'activité.
+
+### Le nombre de joueurs recherchés
+L'utilisateur aura pour obligation de renseigner le nombre de joueurs recherchés pour l'activité.
+
+### Le niveau
+Les clubs.
+
+
+
+
+### Historisation des recherches de joueurs
 Les recherches de joueurs seront historisées si elles sont terminées. 
 Par terminée, il est entendu qu'elles rentrent dans l'un des cas suivants : 
 - L'horaire de la session + la durée de la session à dépassée l'heure actuelle.
-- A définir...
+- A définir ...
 
 ## Les paramètres utilisateurs
 Il y aura toute une liste de menus qui seront détaillés dans les fonctionnalités secondaires.
@@ -75,3 +91,11 @@ Rendre un application totalement payante limiterai le nombre d'utilisateurs. Il 
 
 
 # Évolutions possibles futures
+## A2F
+L'authentification à deux facteurs peut être proposée afin que les utilisateurs puisse garder leurs compte en sécurité, qu'il n'y ait pas usurpation d'identité entre autre.
+
+
+
+# Les informations utilisateurs
+Il est primordial que les utilisateurs aient confiance en l'application. Quel que soit l'aspect, la sureté, la sécurités des informations, le fonctionnement, l'ergonomie, etc.
+Les informations utilisateurs récupérées uniquement celles nécessaires et pas plus. Les utilisateurs pourront, si nécessaire 
