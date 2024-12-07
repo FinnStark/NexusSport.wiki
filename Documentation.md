@@ -1,7 +1,8 @@
 # Introduction
 L'idée de l'application est venu du fait qu'il manquait de moyens pour regrouper facilement des sportifs pour une séance. 
 bien sur il n'est pas nécessaire d'avoir de téléphone ni d’application pour regrouper des gens.
-Le sport étant l'une des activités les plus saines. Les vertus du sport sont nombreuses. Le fairplay, de dépassement de soi, la compétition et bien d'autres encore...
+Le sport étant l'une des activités les plus saines. Les vertus du sport sont nombreuses. Le fairplay, de dépassement de soi, la compétition, le bien être, les sensations fortes et bien d'autres encore...
+Même si un sport est solitaire, certains peuvent préférer pratiquer ce sport à plusieurs pour des questions de sécurité, de plaisir, etc.
 
 L'application sert à réunir des sportifs efficacement pour faire de pratiquer au sein d'un club et/ou autour d'un sport.
 Il ne s'agit pas d'une application pour rencontrer des gens. 
@@ -164,6 +165,12 @@ Il faut éviter le plus possible les bots. Pour se faire il faut se renseigner p
 # Évolutions possibles futures
 ## Activités par lieu géographique
 Il pourrait être intéressant pour ceux qui pratiquent le sport hors club d'avoir une possibilité de trouver d'autres pratiquants. Par exemple pour de la course a pied, ou un match de beach volley, etc...
+
+## Compte pour parents
+Il pourrait être intéressant de réfléchir à un compte pour les parents. Ainsi, les enfants n'auraient pas besoin d'avoir de compte.
+
+## API avec des sites sportifs (Ten'up etc...)
+Il pourrait être intéressant que les clubs puissent lier leurs créneaux à l'application, ainsi, l'application proposerait des créneaux disponible au lieu que l'utilisateur ait vérifier sur des sites tiers..
 
 ## A2F
 L'authentification à deux facteurs peut être proposée afin que les utilisateurs puisse garder leurs compte en sécurité, qu'il n'y ait pas usurpation d'identité entre autre.
