@@ -208,4 +208,4 @@ L'authentification à deux facteurs peut être proposée afin que les utilisateu
 
 # Les informations utilisateurs
 Il est primordial que les utilisateurs aient confiance en l'application. Quel que soit l'aspect, la sureté, la sécurités des informations, le fonctionnement, l'ergonomie, etc.
-Les informations utilisateurs récupérées uniquement celles nécessaires et pas plus. Les utilisateurs pourront, si nécessaire 
+Les informations utilisateurs récupérées uniquement celles nécessaires et pas plus. Les utilisateurs pourront, si nécessaire ajouter d'autres informations comme leur N° de téléphone et adresse.
