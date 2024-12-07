@@ -38,6 +38,9 @@ Par terminée, il est entendu qu'elles rentrent dans l'un des cas suivants :
 - L'horaire de la session + la durée de la session à dépassée l'heure actuelle.
 - A définir ...
 
+### Les filtres
+L'utilisateur doit pouvoir filtrer par club, par niveau etc...
+
 ## Les paramètres utilisateurs
 Il y aura toute une liste de menus qui seront détaillés dans les fonctionnalités secondaires.
 En voici une liste : 
