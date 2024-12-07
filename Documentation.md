@@ -5,6 +5,7 @@ Il ne s'agit pas d'une application pour rencontrer des gens.
 # Fonctionnalités principales
 ## La recherche de joueurs 
 L'utilisateur devra pouvoir poster des recherche de joueurs sur une page principale.
+Une liste des activités sera accessible sur la page principale. Les activités seront d'abord liées à un club. Mais il pourrait être intéressant qu'une activité soit proposée aussi par ville.
 Pour chaque recherche, l'utilisateur devra renseigner les informations suivantes : 
 1. Une description
 2. Un horaire de début
@@ -37,15 +38,16 @@ Il y aura toute une liste de menus qui seront détaillés dans les fonctionnalit
 En voici une liste : 
 1. [Les informations personnelles](#Les-informations-personnelles)
 2. [Les sports](#Les-sports)
-3. [Les clubs du joueurs](#Les-clubs)
+3. [Les clubs de l'utilisateur](#Les-clubs-de-l'utilisateur)
 4. [Les réglages](#Les-réglages)
-5. [Faire un don](#Faire-un-don)
-6. [Premium](#Premium)
-7. [Signaler un bug](#Signaler -un-bug)
-8. [Rapporter un utilisateur](#Rapporter-un-utilisateur)
-9. [Les CGU](#CGU)
-10. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
-11. [Supprimer son compte](#Supprimer-son-compte)
+5. [Premium](#Premium)
+6. [Faire un don](#Faire-un-don)
+7. [Signaler un bug](#Signaler-un-bug)
+8. [Signaler un utilisateur](#Signaler -un-utilisateur)
+9. [Proposer une fonctionnalité](#Proposer-une-fonctionnalité)
+10. [Les CGU](#CGU)
+11. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
+12. [Supprimer son compte](#Supprimer-son-compte)
 
 ## La gestion des clubs
 ### Politique du club
@@ -79,6 +81,23 @@ Ce sera des informations obligatoires. Certains sites de réservations de créne
 
 ### La date de naissance
 La date de naissance ne sera pas obligatoire. 
+
+## Les sports
+Il faudra lister le plus de sports possible. ça ne sera pas évident.
+Si un club ou des utilisateurs ne trouvent pas le sport qu'ils souhaitent, alors ils auront, dans la liste des sport, une choix "Proposer un sport". Ils devront alors ajouter le titre du sport, une description, et proposer des niveaux par défaut si possible.
+
+## Les clubs de l'utilisateur
+
+
+## Les réglages
+## Premium
+## Faire un don
+## Signaler un bug
+## Signaler un utilisateur
+## Proposer une fonctionnalité
+## Les CGU
+## Consulter mes données enregistrées
+## Supprimer son compte
 
 # Financement de l'application
 La réflexion sur le financement de l’application est primordiale afin de payer au moins les frais d'hébergement. l'idée n'est pas, dans un premier temps, de dégager des bénéfices.
@@ -114,6 +133,8 @@ Rendre un application totalement payante limiterai le nombre d'utilisateurs. Il 
 Il faut éviter le plus possible les bots. Pour se faire il faut se renseigner pour savoir comment éviter les bots.
 
 # Évolutions possibles futures
+## Activités par lieu géographique
+Il pourrait être intéressant pour ceux qui pratiquent le sport hors club d'avoir une possibilité de trouver d'autres pratiquants. Par exemple pour de la course a pied, ou un match de beach volley, etc...
 ## A2F
 L'authentification à deux facteurs peut être proposée afin que les utilisateurs puisse garder leurs compte en sécurité, qu'il n'y ait pas usurpation d'identité entre autre.
 
