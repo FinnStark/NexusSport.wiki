@@ -1,5 +1,9 @@
 # Introduction
-L'application sert à réunir des joueurs efficacement pour faire du sport au sein d'un club et/ou d'un sport.
+L'idée de l'application est venu du fait qu'il manquait de moyens pour regrouper facilement des sportifs pour une séance. 
+bien sur il n'est pas nécessaire d'avoir de téléphone ni d’application pour regrouper des gens.
+Le sport étant l'une des activités les plus saines. Les vertus du sport sont nombreuses. Le fairplay, de dépassement de soi, la compétition et bien d'autres encore...
+
+L'application sert à réunir des sportifs efficacement pour faire de pratiquer au sein d'un club et/ou autour d'un sport.
 Il ne s'agit pas d'une application pour rencontrer des gens. 
 
 # Fonctionnalités principales
