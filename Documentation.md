@@ -55,15 +55,38 @@ En voici une liste :
 12. [Supprimer son compte](#Supprimer-son-compte)
 
 ## La gestion des clubs
+### Création d'un club
+N'importe quel utilisateur pourra créer un club. Seulement, afin qu'un club puisse être actif, il faudra payer une somme par mois ou par an.
+
+### Données liées à un club.
+Un club se défini par un nom, une description, des sports, un lieu (position GPS?).
+
 ### Politique du club
 Les gestionnaires de club pourront décider de créer un club public, semi privé ou privé. Un paramètre pourra être modifié et sera prit en compte instantanément.
 
-### Message en avant
-Les gestionnaires de club pourront envoyer un message à destination de leurs adhérents sur le fil de recherche des joueurs.
+### Gestion des administrateurs
+Le créateur du club pourra rajouter des administrateurs s'il le souhaite. Et autant qu'il le souhaite.
+
+### Gestion des sports
+Les administrateurs pourront ajouter plusieurs sport au club.
+
+### Gestion des niveaux
+Les niveaux pour chaque sport auront une définition par défaut dans l'application. Les administrateurs pourront alors utiliser cette définition ou en redéfinir une nouvelle.
+
+### Message en avant/News
+IL y aura pour chaque club un écran des "news".
+Les gestionnaires de club pourront envoyer un message à destination de leurs adhérents qui s'affichera sur le fil de recherche des joueurs.
+Ce message pourrait être épinglé pour une durée en haut de la recherche de joueurs pour ce club. 
+Il restera visible visible dans un écran des "news" du club éventuellement.
+Les adhérents pourront "aimer" les news, et le commenter.
 
 ### Purge des joueurs
 Les gestionnaires de club doivent avoir un moyen de purger leurs joueurs afin que si d'une année sur l'autre les joueurs ne ré-adhèrent pas, ils puisse les purger sans faire du cas par cas. (Éventuellement proposer d'ajouter une date de fin d'adhésion qui serait un paramètre par défaut).
 ça peut être un QR-code proposé au club afin que lors de la ré adhésion, le joueur scan juste le code et sont adhésion dans l'application est prolongée.
+
+### Suppression d'un club
+La suppression d'un club sera définitive. Mais la demande ne sera pas instantanée. Dans un premier temps, les utilisateurs seront notifiés que le club auquel ils ont adhéré sera supprimé. Les joueurs ne pourront plus poster de nouvelle recherche de joueurs. Et au bout d'un certain laps de temps, le club sera définitivement supprimé.
+Tout comme une demande de suppression de compte, la suppression d'un club supprimera toutes les données liées à ce club.
 
 ## Les messages privés
 Afin que les joueurs puissent échanger s'ils le souhaitent sur des détails en privé. Il faudra un système de messagerie. La messagerie devra être chiffrée afin de respecter la vie privée des utilisateurs. 
@@ -163,8 +186,12 @@ Il faut éviter le plus possible les bots. Pour se faire il faut se renseigner p
 
 
 # Évolutions possibles futures
+## Club - Gestion des adhérents
+Dans certains cas, il pourrait être intéressant de donner un "rôle" aux personnes ayant adhéré au club sur l'application. Comme faire une différence entre internes et externes. Et si dans des périodes où les terrains sont surbookés, les administrateurs auront la possibilité de restreindre certains rôles sur la réservation voire la désactiver.
+
 ## Activités par lieu géographique
 Il pourrait être intéressant pour ceux qui pratiquent le sport hors club d'avoir une possibilité de trouver d'autres pratiquants. Par exemple pour de la course a pied, ou un match de beach volley, etc...
+Il faudra trouver un moyen afin que les clubs ne ferment pas pour ouvrir de façon géographique. Car la fonctionnalité "Activités par lieu géographique" sera probablement gratuite.
 
 ## Compte pour parents
 Il pourrait être intéressant de réfléchir à un compte pour les parents. Ainsi, les enfants n'auraient pas besoin d'avoir de compte.
