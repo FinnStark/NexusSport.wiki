@@ -55,7 +55,8 @@ En voici une liste :
 9. [Proposer une fonctionnalité](#Proposer-une-fonctionnalité)
 10. [Les CGU (Conditions Générales d'Utilisation)](#Les-Conditions-Générales-d'Utilisation)
 11. [Consulter mes données enregistrées](#Consulter-mes-données-enregistrées)
-12. [Supprimer son compte](#Supprimer-son-compte)
+12. [Déconnexion](#Déconnexion)
+13. [Supprimer son compte](#Supprimer-son-compte)
 
 ## La connexion
 Les utilisateurs pourront utiliser des sites tiers [Facebook, Google, etc] pour s'inscrire/se connecter.
@@ -152,6 +153,9 @@ Les seront et doivent toujours être disponibles pour l'utilisateur.
 
 ## Consulter mes données enregistrées
 L'utilisateur doit avoir accès aux données qui ont été collectées.
+
+## Déconnexion
+Déconnexion de l'utilisateur.
 
 ## Supprimer son compte
 L'utilisateur doit pouvoir supprimer son compte. Cette action est irréversible et entraine une suppression de toutes ses données (messages, adhésions aux clubs, messageries privées avec d'autres joueurs, etc...)
