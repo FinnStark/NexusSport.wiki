@@ -193,6 +193,7 @@ Rendre un application totalement payante limiterai le nombre d'utilisateurs. Il 
 # Axes de réflexion 
 ## Les bots
 Il faut éviter le plus possible les bots. Pour se faire il faut se renseigner pour savoir comment éviter les bots.
+   => Les captcha
 
 
 # Évolutions possibles futures
