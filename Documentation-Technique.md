@@ -1,3 +1,5 @@
 # Documentation Technique
 ## API
-### EndPoints
+### EndPoints par lots.
+#### lot 1 
+##### Endpoint 1
