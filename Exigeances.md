@@ -4,13 +4,16 @@ bien sur il n'est pas nécessaire d'avoir de téléphone ni d’application pour
 Le sport étant l'une des activités les plus saines. Les vertus du sport sont nombreuses. Le fairplay, de dépassement de soi, la compétition, le bien être, les sensations fortes et bien d'autres encore...
 Même si un sport est solitaire, certains peuvent préférer pratiquer ce sport à plusieurs pour des questions de sécurité, de plaisir, etc.
 
-L'application sert à réunir des sportifs efficacement pour faire de pratiquer au sein d'un club et/ou autour d'un sport.
+Puis l'idée a évoluée vers une idée où ça ne s'orienterait pas uniquement vers le sport mais aussi toutes sortes d'activités.
+
+L'application sert à réunir des potentiels participants d’activités efficacement pour faire de pratiquer au sein d'un club et/ou autour d'une activité.
 Il ne s'agit pas d'une application pour rencontrer des gens. 
 
 # Fonctionnalités principales
 ## La recherche de joueurs 
-L'utilisateur devra pouvoir poster des recherche de joueurs sur une page principale.
-Une liste des activités sera accessible sur la page principale. Les activités seront d'abord liées à un club. Mais il pourrait être intéressant qu'une activité soit proposée aussi par ville.
+L'utilisateur devra pouvoir poster des recherche de participants sur une page principale.
+Une liste des activités sera accessible sur la page principale. Les activités seront d'abord liées à un club. 
+Plus tard, il sera intéressant qu'une activité soit proposée aussi par lieux géographique.
 Pour chaque recherche, l'utilisateur devra renseigner les informations suivantes : 
 1. Une description
 2. Un horaire de début
