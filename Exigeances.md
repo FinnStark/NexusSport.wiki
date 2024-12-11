@@ -56,6 +56,7 @@ En voici une liste :
 1. [Les informations personnelles](#Les-informations-personnelles)
 2. [Les sports](#Les-sports)
 3. [Les clubs de l'utilisateur](#Les-clubs-de-l'utilisateur)
+4. [Historique des activités](#Historique-des-activités)
 4. [Les réglages](#Les-réglages)
 5. [Premium](#Premium)
 6. [Faire un don](#Faire-un-don)
@@ -138,6 +139,8 @@ Un Utilisateur pourra adhérer à un club et le quitter.
 La recherche des clubs se fera par nom, ou sur une carte éventuellement.
 L'utilisateur devra saisir ses niveaux en fonction des niveaux proposés par club si elles existent, le cas échéant, en fonction des niveaux proposés par l'application.
 L'utilisateur pourra, s'il le désire, enregistrer des paramètres par défaut pour une recherche de joueur dans ce club. Ainsi il aura juste a modifier la date et potentiellement la durée.
+
+## Historique des activités
 
 ## Les réglages
 Le menu réglages concerne tout ce qui touche aux paramètres de l'application. C'est a dire, les notifications etc.
