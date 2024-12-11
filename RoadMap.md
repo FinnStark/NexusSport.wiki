@@ -1,6 +1,6 @@
 # Road Map
 
-## Lot 1 // Le MVP
+## Lot 1 Le MVP
 MVP est une application qui permet aux joueurs de chercher d'autres participants pour leurs activités pour le Club GDR.
 
 ## Lot 2 : Filtres par défaut
