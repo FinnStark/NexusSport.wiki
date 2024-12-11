@@ -44,6 +44,12 @@ Par terminée, il est entendu qu'elles rentrent dans l'un des cas suivants :
 ### Les filtres
 L'utilisateur doit pouvoir filtrer par club, par niveau etc...
 
+## Les notifications dans l'application
+Les utilisateurs auront des notifications qu'ils pourront consulter dans l'application (et paramétrables) pour cas cas suivants par exemple : 
+* Leur session de recherche est pleine. 
+* Pour leur session pleine, un joueur a annuler.
+* ...
+
 ## Les paramètres utilisateurs
 Il y aura toute une liste de menus qui seront détaillés dans les fonctionnalités secondaires.
 En voici une liste : 
