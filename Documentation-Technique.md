@@ -1,125 +1,125 @@
 # EndPoints
-## <ins>Common</ins>
-### <ins>/common/report - POST signaler</ins>
+## Common
+### /common/report - POST signaler
 
-### <ins>/common/notifications- GET notifications</ins>
+### /common/notifications- GET notifications
 
-## <ins>Activitées [Home]</ins>
-### <ins>/activities/getOpenedActivities - GET de la liste des activités ouvertes répondant aux filtres</ins>
+## Activitées [Home]
+### /activities/getOpenedActivities - GET de la liste des activités ouvertes répondant aux filtres
 
-### <ins>/activities/createActivity - POST création d'une proposition d'activité</ins>
+### /activities/createActivity - POST création d'une proposition d'activité
 
-### <ins>/activities/editActivity - POST Modification d'une activité</ins>
+### /activities/editActivity - POST Modification d'une activité
 
-### <ins>/activities/deleteActivity - POST suppression d'une activité</ins>
+### /activities/deleteActivity - POST suppression d'une activité
 
-### <ins>/activities/joinActivity - POST S'ajouter a une activité</ins>
+### /activities/joinActivity - POST S'ajouter a une activité
 
-### <ins>/activities/leaveActivity - POST Quitter une activitée</ins>
+### /activities/leaveActivity - POST Quitter une activitée
 
-### <ins>/activities/addParticipant- POST Ajouter un participant qui n'est pas soi meme </ins>
+### /activities/addParticipant- POST Ajouter un participant qui n'est pas soi meme 
 
-### <ins>/activities/removeParticipant- POST retirer un participant qui n'est pas soi meme </ins>
+### /activities/removeParticipant- POST retirer un participant qui n'est pas soi meme 
 
-### <ins>/activities/getActivity - GET une activité (son détail + ses mps)</ins>
+### /activities/getActivity - GET une activité (son détail + ses mps)
 
-### <ins>/activities/sendCommentary - POST Ajouter un commentaire à une activitée</ins>
+### /activities/sendCommentary - POST Ajouter un commentaire à une activitée
 
 
 
-## <ins>Filtre activités</ins>
+## Filtre activités
 
-### <ins>/activitiesFilters/getListClubs - GET Une liste des clubs auxquels le user adhère</ins>
+### /activitiesFilters/getListClubs - GET Une liste des clubs auxquels le user adhère
 
-### <ins>/activitiesFilters/getListExistingActivities - GET Une liste des activitées proposées par le club</ins>
+### /activitiesFilters/getListExistingActivities - GET Une liste des activitées proposées par le club
 
-### <ins>/activitiesFilters/getLevels - GET Une liste des niveaux pour l'activité / le club</ins>
+### /activitiesFilters/getLevels - GET Une liste des niveaux pour l'activité / le club
 
 
 
-## <ins>filtres par defaut</ins>
+## filtres par defaut
 
-### <ins>/dafaultFilters/getListDefaultFilters - GET Une liste des filtres que j'ai créé par defaut</ins>
+### /dafaultFilters/getListDefaultFilters - GET Une liste des filtres que j'ai créé par defaut
 
-### <ins>/dafaultFilters/createDefaultFilters - POST créer un filtre par defaut</ins>
+### /dafaultFilters/createDefaultFilters - POST créer un filtre par defaut
 
-### <ins>/dafaultFilters/editDefaultFilters - POST modifier un filtre par defaut</ins>
+### /dafaultFilters/editDefaultFilters - POST modifier un filtre par defaut
 
-### <ins>/dafaultFilters/deleteDefaultFilters - POST supprimer un filtre par defaut</ins>
+### /dafaultFilters/deleteDefaultFilters - POST supprimer un filtre par defaut
 
 
 
-## <ins>Messages privés</ins>
+## Messages privés
 
-### <ins>/privateMessages/getListConversation - GET Une liste des converstaions des MP & des Groupes</ins>
+### /privateMessages/getListConversation - GET Une liste des converstaions des MP & des Groupes
 
-### <ins>/privateMessages/getListMessages - GET Une liste Messages</ins>
+### /privateMessages/getListMessages - GET Une liste Messages
 
-### <ins>/privateMessages/sendMessages - POST Un Message</ins>
+### /privateMessages/sendMessages - POST Un Message
 
 
 
-## <ins>Clubs</ins>
+## Clubs
 
-### <ins>/club/createClub - POST Créer un club</ins>
+### /club/createClub - POST Créer un club
 
-### <ins>/club/deleteClub - POST supprimer un club</ins>
+### /club/deleteClub - POST supprimer un club
 
-### <ins>/club/editClub - POST modifier un club</ins>
+### /club/editClub - POST modifier un club
 
-### <ins>/club/editMember - POST modifier un membre</ins>
+### /club/editMember - POST modifier un membre
 
-### <ins>/club/removeMember - POST supprimer un membre</ins>
+### /club/removeMember - POST supprimer un membre
 
-### <ins>/club/invitMember - POST inviter un membre</ins>
+### /club/invitMember - POST inviter un membre
 
-### <ins>/club/addMember - POST ajouter un membre</ins>
+### /club/addMember - POST ajouter un membre
 
-### <ins>/club/applyToClub - POST postuler à un club.</ins>
+### /club/applyToClub - POST postuler à un club.
 
-### <ins>/club/cancelApplyToClub - POST annuler postuler à un club.</ins>
+### /club/cancelApplyToClub - POST annuler postuler à un club.
 
-### <ins>/club/leaveClub - POST quitter un club.</ins>
+### /club/leaveClub - POST quitter un club.
 
-### <ins>/club/extendMembership - GET permet de récupérer un QR code(Ou lien, ou autre) sur demande des admins permet aux utilisateurs de prolonger leur adhésion</ins>
+### /club/extendMembership - GET permet de récupérer un QR code(Ou lien, ou autre) sur demande des admins permet aux utilisateurs de prolonger leur adhésion
 
 
 
-## <ins>Utilisateur</ins>
+## Utilisateur
 
-### <ins>/user/getPublicUserInformations - GET récupérer les informations publique d'un utilisateur</ins>
+### /user/getPublicUserInformations - GET récupérer les informations publique d'un utilisateur
 
-### <ins>/user/getPrivateUserInformations - GET récupérer les informations privées d'un utilisateur</ins>
+### /user/getPrivateUserInformations - GET récupérer les informations privées d'un utilisateur
 
-### <ins>/user/createUser - POST création d'un utilisateur</ins>
+### /user/createUser - POST création d'un utilisateur
 
-### <ins>/user/deleteUser - POST suppression d'un utilisateur</ins>
+### /user/deleteUser - POST suppression d'un utilisateur
 
-### <ins>/user/editUser - POST modification d'un utilisateur</ins>
+### /user/editUser - POST modification d'un utilisateur
 
-### <ins>/user/editPasword - POST modification du mot de passe de l'utilisateur</ins>
+### /user/editPasword - POST modification du mot de passe de l'utilisateur
 
-### <ins>/user/editMail - POST modification du email de l'utilisateur</ins>
+### /user/editMail - POST modification du email de l'utilisateur
 
-### <ins>/user/setPremium - POST L'utilisateur devient Premium (ou pas?)</ins>
+### /user/setPremium - POST L'utilisateur devient Premium (ou pas?)
 
-### <ins>/user/getSavedData - GET les données utilisateurs enregistrées</ins>
+### /user/getSavedData - GET les données utilisateurs enregistrées
 
-### <ins>/user/singIn- POST connexion (POST car token)</ins>
+### /user/singIn- POST connexion (POST car token)
 
-### <ins>/user/singOut- POST déconnexion (POST car token)</ins>
+### /user/singOut- POST déconnexion (POST car token)
 
-### <ins>/user/forgotPassword - POST mot de passe oublié</ins>
+### /user/forgotPassword - POST mot de passe oublié
 
 
 
-## <ins>Paramètres divers </ins>
+## Paramètres divers 
 
-### <ins>/miscellaneousSettings/editNotifications- POST modification des nodification</ins>
+### /miscellaneousSettings/editNotifications- POST modification des nodification
 
-### <ins>/miscellaneousSettings/reportBug- POST Signaler un bug</ins>
+### /miscellaneousSettings/reportBug- POST Signaler un bug
 
-### <ins>/miscellaneousSettings/suggestImprovement - POST proposer une évolution</ins>
+### /miscellaneousSettings/suggestImprovement - POST proposer une évolution
 
 
 
