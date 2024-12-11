@@ -11,6 +11,8 @@ Création d'un club disponible pour n'importe quel utilisateurs.
 Les clubs pourront créer des événements. 
 Les clubs pourront mettre des news.
 
+## Lot 3.5 : Les notations des joueurs (en club)?
+
 ## Lot 4 Les Ressources du Club
 Le club pourra mettre a disposition des ressources (terrains, équipements...) pour que les réservations soient plus spécifiques.
 
