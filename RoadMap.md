@@ -11,6 +11,7 @@ Les clubs pourront mettre des news.
 ## Lot 3 : Filtres par défaut
 NICE TO HAVE ELLE A DIT
 Les utilisateurs pourront avoir des filtres par défaut dans leurs paramètres. 
+
 ## Lot 3.5 : Les notations des joueurs (en club)?
 
 ## Lot 4 Les Ressources du Club
