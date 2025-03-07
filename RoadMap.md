@@ -3,15 +3,14 @@
 ## Lot 1 Le MVP
 MVP est une application qui permet aux joueurs de chercher d'autres participants pour leurs activités pour le Club GDR.
 
-## Lot 2 : Filtres par défaut
-NICE TO HAVE ELLE A DIT
-Les utilisateurs pourront avoir des filtres par défaut dans leurs paramètres. 
-
-## Lot 3 : Les clubs
+## Lot 2 : Les clubs
 Création d'un club disponible pour n'importe quel utilisateurs.
 Les clubs pourront créer des événements. 
 Les clubs pourront mettre des news.
 
+## Lot 3 : Filtres par défaut
+NICE TO HAVE ELLE A DIT
+Les utilisateurs pourront avoir des filtres par défaut dans leurs paramètres. 
 ## Lot 3.5 : Les notations des joueurs (en club)?
 
 ## Lot 4 Les Ressources du Club
