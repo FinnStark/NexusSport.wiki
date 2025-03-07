@@ -4,6 +4,7 @@
 MVP est une application qui permet aux joueurs de chercher d'autres participants pour leurs activités pour le Club GDR.
 
 ## Lot 2 : Filtres par défaut
+NICE TO HAVE ELLE A DIT
 Les utilisateurs pourront avoir des filtres par défaut dans leurs paramètres. 
 
 ## Lot 3 : Les clubs
@@ -25,3 +26,4 @@ Parfois les clubs ne sont pas nécessaires pour faire une activité. Une activit
 ## Lot 7 : Gestion Calendaire des Ressources.
 Les ressources ajoutés pourraient avoir un planning.
 Si des clubs utilisent déjà des sites de réservations pour leurs ressources, voir s'il peuvent être intégrés dans l'outil.
+
